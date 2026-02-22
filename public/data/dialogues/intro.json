@@ -1,0 +1,51 @@
+{
+    "id": "intro",
+    "sequences": {
+        "boot": [
+            {
+                "text": "NEXUS GATEWAY OS [Versión 4.0.2]",
+                "delay": 0
+            },
+            {
+                "text": "(c) 2024 Nexus Corp. Todos los derechos reservados.",
+                "delay": 200
+            },
+            {
+                "text": "",
+                "delay": 400
+            },
+            {
+                "text": "Cargando entorno de red...",
+                "delay": 600
+            }
+        ],
+        "connected": [
+            {
+                "text": "Localhost: 127.0.0.1 listo.",
+                "delay": 0
+            },
+            {
+                "text": "Escribe 'help' para comenzar la intrusión.",
+                "delay": 200
+            }
+        ],
+        "victory": [
+            {
+                "text": "██████████████████████████████████████",
+                "delay": 0
+            },
+            {
+                "text": "  MISIÓN COMPLETADA — EXTRACCIÓN EXITOSA",
+                "delay": 300
+            },
+            {
+                "text": "  Los datos han sido asegurados.",
+                "delay": 500
+            },
+            {
+                "text": "██████████████████████████████████████",
+                "delay": 700
+            }
+        ]
+    }
+}

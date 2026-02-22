@@ -1,0 +1,51 @@
+{
+    "nodeId": "gateway",
+    "defaultUsername": "Abejorro",
+    "tree": {
+        "/": {
+            "README.txt": {
+                "type": "file",
+                "content": "BIENVENIDO AL SISTEMA NEXUS.\nUse 'help' para ver los comandos disponibles.\nObjetivo: Obtener acceso root y extraer 'DATABASE_SECURE.db'."
+            },
+            "bin": {
+                "type": "dir"
+            },
+            "logs": {
+                "type": "dir"
+            },
+            "etc": {
+                "type": "dir"
+            },
+            "home": {
+                "type": "dir"
+            }
+        },
+        "/logs": {
+            "connection.log": {
+                "type": "file",
+                "content": "12:00 - User admin logged from 192.168.1.55\n12:05 - Failed login attempt: root\n12:10 - Note: Password reset to 'blue_phoenix_2024' for node_01."
+            }
+        },
+        "/etc": {
+            "config.sys": {
+                "type": "file",
+                "content": "GATEWAY_PORT=8080\nFIREWALL=ACTIVE\nAUTH_METHOD=BASIC"
+            },
+            "shadow.bak": {
+                "type": "file",
+                "content": "admin:?? (Encrypted: salt_99_88_77)"
+            }
+        },
+        "/home": {
+            "Abejorro": {
+                "type": "dir"
+            }
+        },
+        "/home/Abejorro": {
+            "notes.txt": {
+                "type": "file",
+                "content": "Recordatorio: El comando 'ssh' sirve para saltar a otros nodos si tienes la IP."
+            }
+        }
+    }
+}
