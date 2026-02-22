@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Abejorro Digital - Terminal (v.1.0.0) — Simulador de hacking interactivo con interfaz CRT retro.">
+    <title>Abejorro Digital - Terminal (v.1.0.0)</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon-16x16.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Carga de Phaser como script global para máxima compatibilidad -->
+    <script src="/phaser.js"></script>
+    <script type="importmap">
+    {
+        "imports": {
+            "phaser": "/src/phaser-bridge.js",
+            "@core/": "/src/core/",
+            "@scenes/": "/src/scenes/",
+            "@data/": "/data/"
+        }
+    }
+    </script>
+    <style>
+        @font-face {
+            font-family: 'ZenDots-Regular';
+            src: url('assets\fonts\ZenDots-Regular.ttf') format('truetype');
+        }
+
+        @font-face {
+            font-family: 'SUSE Mono';
+            src: url('assets/fonts/SUSE_Mono/static/SUSEMono-Regular.ttf') format('truetype');
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #000;
+        }
+
+        #game-container {
+            width: 100%;
+            height: 100%;
+        }
+
+        #game-container canvas {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="game-container"></div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

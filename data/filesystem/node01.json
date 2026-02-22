@@ -1,0 +1,21 @@
+{
+    "nodeId": "node_01",
+    "defaultUsername": "operator",
+    "tree": {
+        "/": {
+            "work": {
+                "type": "dir"
+            },
+            "secret_key.txt": {
+                "type": "file",
+                "content": "KEY_FRAGMENT: 0x88AF1"
+            }
+        },
+        "/work": {
+            "schedule.txt": {
+                "type": "file",
+                "content": "Mantenimiento programado: ciclo de rotación de llaves cada 72h."
+            }
+        }
+    }
+}

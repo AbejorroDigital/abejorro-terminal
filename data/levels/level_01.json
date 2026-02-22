@@ -1,0 +1,40 @@
+{
+    "id": "level_01",
+    "name": "Nexus Cipher",
+    "description": "Operación de infiltración en la red corporativa Nexus.",
+    "objective": "Obtener acceso root y extraer DATABASE_SECURE.db del Mainframe.",
+    "nodes": [
+        {
+            "id": "gateway",
+            "name": "Gateway",
+            "ip": "127.0.0.1",
+            "securityLevel": 0,
+            "filesystem": "gateway.json",
+            "isStartNode": true
+        },
+        {
+            "id": "node_01",
+            "name": "Node_01",
+            "ip": "192.168.1.55",
+            "securityLevel": 1,
+            "password": "blue_phoenix_2024",
+            "filesystem": "node01.json"
+        },
+        {
+            "id": "mainframe",
+            "name": "Mainframe",
+            "ip": "10.0.0.1",
+            "securityLevel": 2,
+            "password": "0x88AF1_ROOT",
+            "filesystem": "mainframe.json",
+            "hackable": true,
+            "hackRequires": "secret_key.txt",
+            "hackReveals": "0x88AF1_ROOT"
+        }
+    ],
+    "victoryCondition": {
+        "type": "file_read",
+        "target": "DATABASE_SECURE.db",
+        "node": "mainframe"
+    }
+}

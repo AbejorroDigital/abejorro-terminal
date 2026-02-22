@@ -1,0 +1,16 @@
+{
+    "nodeId": "mainframe",
+    "defaultUsername": "admin",
+    "tree": {
+        "/": {
+            "DATABASE_SECURE.db": {
+                "type": "file",
+                "content": "DATOS CONFIDENCIALES: [CLIENTE_A: $5M], [CLIENTE_B: $12M]... HACK COMPLETO."
+            },
+            "admin_access.log": {
+                "type": "file",
+                "content": "Todos los movimientos registrados."
+            }
+        }
+    }
+}
